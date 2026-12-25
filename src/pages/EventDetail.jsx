@@ -26,7 +26,7 @@ function EventDetail(){
     if (error) return <p>{error}</p>;
     if (!event) return <p>Event not found</p>
     return(
-        <div>
+        <div className="card">
             <h1>{event.title}</h1>
             <p>Date: {event.date}</p>
             <p>Location: {event.location}</p>

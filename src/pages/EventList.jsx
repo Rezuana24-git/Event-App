@@ -42,9 +42,12 @@ function EventList(){
     return(
         <>
            {events.map((ev)=>(
-            <div key={ev.id} >
-                <Link to={`/events/${ev.id}`}>{ev.title}</Link>
-                </div>
+            <div key={ev.id} className="card" >
+                <Link to={`/events/${ev.id}`}>
+                    <h3>{ev.title}</h3>
+                    <p>📅 {ev.date} · 📍 {ev.location}</p>
+                </Link>
+            </div>
                 ))}
         </>
     );
