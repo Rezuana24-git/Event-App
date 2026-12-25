@@ -1,3 +1,9 @@
+# Event- App
+Event App lets you browse events, see their details and create new ones.
+Built with React, React Router and MockAPI.
+
+# Live Demo
+[View live demo](https://rezuana24-git.github.io/Event-App/)
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
