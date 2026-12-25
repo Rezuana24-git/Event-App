@@ -5,16 +5,21 @@ import CreateEvent from './pages/CreateEvent'
 import EventDetail from './pages/EventDetail'
 import EventList from './pages/EventList'
 import NotFound from './pages/NotFound'
+import Navbar from './components/Navbar'
 function App() {
 
   return (
+    <>
+    <Navbar />
     <Routes>
-      <Route path='/' element={<About />}/>
+      <Route path='/' element={<EventList />}/>
+      <Route path='/about' element={<About />}/>
       <Route path='/createEvent' element={<CreateEvent />}/>
       <Route path='/events/:id' element={<EventDetail />}/>
-      <Route path='/eventList' element={<EventList />}/>
       <Route path='/*' element={<NotFound />}/>
     </Routes>
+    </>
+    
   )
 }
 
